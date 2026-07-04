@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#080c10" />
+  <rect x="15" y="15" width="34" height="34" rx="7" fill="#0d1420" stroke="#00ff88" stroke-width="3" />
+  <g stroke="#00ff88" stroke-width="3" stroke-linecap="round">
+    <path d="M22 9v6" />
+    <path d="M32 9v6" />
+    <path d="M42 9v6" />
+    <path d="M22 49v6" />
+    <path d="M32 49v6" />
+    <path d="M42 49v6" />
+    <path d="M9 22h6" />
+    <path d="M9 32h6" />
+    <path d="M9 42h6" />
+    <path d="M49 22h6" />
+    <path d="M49 32h6" />
+    <path d="M49 42h6" />
+  </g>
+  <circle cx="50" cy="14" r="4" fill="#00ff88" opacity="0.9" />
+  <path d="M47 17 40 24" stroke="#00ff88" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+  <text
+    x="32"
+    y="39"
+    fill="#ffffff"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="20"
+    font-weight="800"
+    letter-spacing="-1"
+    text-anchor="middle"
+  >AI</text>
+</svg>

@@ -1,0 +1,25 @@
+# AiPcBuilder
+
+> AI-assisted PC parts picker for gaming, streaming, and workstation builds.
+
+AiPcBuilder helps visitors answer a few quick questions and receive a compatible PC parts list based on budget, resolution, use case, and preferences.
+
+## Site
+
+- Ai Pc Builder: https://aipcbuilder.tech/
+- Privacy Policy: https://aipcbuilder.tech/privacy-policy
+- Affiliate Disclosure: https://aipcbuilder.tech/affiliate-disclosure
+
+## Notes
+
+- Product links may include affiliate links.
+- Prices and availability can change after a recommendation is generated.
+- Recommendations are intended as shopping guidance, not a guarantee of retailer pricing, stock, or final compatibility with every future product revision.
+
+## Primary Topics
+
+- Custom PC building
+- PC parts compatibility
+- Gaming PC recommendations
+- Streaming PC recommendations
+- Workstation PC recommendations
